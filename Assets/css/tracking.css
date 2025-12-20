@@ -1,0 +1,265 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9fb;
+    margin: 0;
+    padding: 20px; /* Default padding for mobile */
+}
+
+/* Header Section */
+.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: -10px;
+    margin-bottom: 10px;
+}
+
+.head p {
+    margin: 0;
+    font-size: 16px;
+    font-weight: bolder;
+}
+
+.head_img {
+    padding: 25px 20px;
+    height: auto;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+img {
+    margin-top: 10px;
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+}
+
+/* Tracking Container */
+.tracking-container {
+    background: white;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    max-width: 900px;
+    margin: auto;
+}
+
+.top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.label {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.tracking-number {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 5px 0 15px;
+    color: #1b2c57;
+}
+
+.action-row button {
+    background: none;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    color: #0a4fed;
+    cursor: pointer;
+    margin-right: 20px;
+}
+
+.remove {
+    color: #1b2c57;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.content-row {
+    display: flex;
+    gap: 20px;
+    flex-direction: column; /* Mobile-friendly */
+}
+
+/* LEFT BOX — Wider on mobile */
+.left-box {
+    width: 100%; /* Make wider on mobile */
+    background: #ecf5ed;
+    padding: 20px;
+    border-left: 6px solid #1ba448;
+    border-radius: 4px;
+    box-sizing: border-box; /* Keeps box shape */
+}
+
+.left-box h3 {
+    margin-top: 0;
+    color: #1b2c57;
+}
+
+.left-box p {
+    line-height: 1.5;
+}
+
+.more-tracking .premium {
+    color: #0a4fed;
+    font-weight: bold;
+}
+
+/* RIGHT PANEL */
+.right-box {
+    width: 100%;
+    padding: 20px;
+}
+
+.status {
+    color: #1ba448;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.check {
+    font-size: 24px;
+    margin-right: 6px;
+}
+
+.delivered-sub {
+    margin: 3px 0 10px;
+    font-weight: bold;
+    color: #1b2c57;
+}
+
+.location {
+    color: #1b2c57;
+    margin-bottom: 15px;
+}
+
+.history {
+    color: #0a4fed;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.status-link {
+    margin-top: 15px;
+    color: #0a4fed;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* FOOTER IMAGE — Center on mobile */
+.footer_img {
+    margin: 40px auto 0 auto; /* Centers image */
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+}
+
+/* FOLLOW SECTION */
+.follow-section {
+    display: flex;
+    padding: 20px 0;
+    font-size: medium;
+    font-weight: 550;
+    flex-direction: column;
+    align-items: center;
+}
+
+.follow-text {
+    color: #005da6;
+    text-transform: capitalize;
+    margin-bottom: -20px;
+}
+
+/* FOOTER */
+.footer {
+    height: auto;
+    margin-bottom: 0;
+}
+
+.footer-bottom {
+    background: #005da6;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column; /* Mobile */
+    align-items: center;
+    gap: 10px;
+}
+
+/* COPYRIGHT — Keep in ONE LINE */
+.footer-bottom p,
+.footer-bottom a {
+    white-space: nowrap;
+}
+
+.footer-bottom a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-bottom a:hover {
+    text-decoration: underline;
+}
+
+/* Tablet Styles (768px and up) */
+@media (min-width: 768px) {
+
+    body {
+        padding: 40px;
+    }
+
+    .tracking-container {
+        padding: 30px;
+    }
+
+    .content-row {
+        flex-direction: row;
+    }
+
+    .left-box,
+    .right-box {
+        width: 50%;
+    }
+
+    .follow-section {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .follow-text {
+        margin-left: 30px;
+    }
+
+    .footer_img {
+        margin-left: 30px;
+    }
+}
+
+/* Desktop Styles (1024px and up) */
+@media (min-width: 1024px) {
+
+    .tracking-container {
+        padding: 45px;
+    }
+
+    img {
+        width: 350px;
+    }
+
+    .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
